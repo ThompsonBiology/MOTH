@@ -1,0 +1,24 @@
+{
+  "accession": "ST004767",
+  "captured_utc": "2026-12-21T01:11:49Z",
+  "files": {
+    "ST004767_factors.json": {
+      "sha256": "422e3ba9fbe88d3845513c70fa0ee9c73d1687b6954f431ed97763eceaaa8673",
+      "bytes": 57028,
+      "url": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST004767/factors"
+    },
+    "AN008060_mwtab.txt": {
+      "sha256": "1bd0a605391a88d32e1f116c8a9c0db3bbe46f5b1f2d8550dbdf340b92e26294",
+      "bytes": 2386344,
+      "url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN008060/mwtab/txt"
+    },
+    "AN008061_mwtab.txt": {
+      "sha256": "fe2ef0bf6a359d9a0e262d40ea434ab07a437f9eeef07b8b75365b3a813e29bb",
+      "bytes": 1763369,
+      "url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN008061/mwtab/txt"
+    }
+  },
+  "note": "Captured so that this analysis reproduces the published numbers without a network call, and so that any later change upstream is detectable rather than silent.",
+  "study_id": "ST004767",
+  "source": "NIH Metabolomics Workbench (frozen from local verified cache)"
+}

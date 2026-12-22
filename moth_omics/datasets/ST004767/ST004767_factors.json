@@ -1,0 +1,1682 @@
+{
+  "1": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP001",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578921",
+    "raw_data": "NEG_AP001.mzXML POS_AP001.mzXML"
+  },
+  "2": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP002",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578923",
+    "raw_data": "NEG_AP002.mzXML POS_AP002.mzXML"
+  },
+  "3": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP003",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578924",
+    "raw_data": "NEG_AP003.mzXML POS_AP003.mzXML"
+  },
+  "4": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP004",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578907",
+    "raw_data": "NEG_AP004.mzXML POS_AP004.mzXML"
+  },
+  "5": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP005",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578895",
+    "raw_data": "NEG_AP005.mzXML POS_AP005.mzXML"
+  },
+  "6": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP006",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578896",
+    "raw_data": "NEG_AP006.mzXML POS_AP006.mzXML"
+  },
+  "7": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP007",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578918",
+    "raw_data": "NEG_AP007.mzXML POS_AP007.mzXML"
+  },
+  "8": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP008",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578917",
+    "raw_data": "NEG_AP008.mzXML POS_AP008.mzXML"
+  },
+  "9": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP009",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578916",
+    "raw_data": "NEG_AP009.mzXML POS_AP009.mzXML"
+  },
+  "10": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP010",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578915",
+    "raw_data": "NEG_AP010.mzXML POS_AP010.mzXML"
+  },
+  "11": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP011",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578914",
+    "raw_data": "NEG_AP011.mzXML POS_AP011.mzXML"
+  },
+  "12": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP012",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578913",
+    "raw_data": "NEG_AP012.mzXML POS_AP012.mzXML"
+  },
+  "13": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP013",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578912",
+    "raw_data": "NEG_AP013.mzXML POS_AP013.mzXML"
+  },
+  "14": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP014",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578911",
+    "raw_data": "NEG_AP014.mzXML POS_AP014.mzXML"
+  },
+  "15": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP015",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578910",
+    "raw_data": "NEG_AP015.mzXML POS_AP015.mzXML"
+  },
+  "16": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP016",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578909",
+    "raw_data": "NEG_AP016.mzXML POS_AP016.mzXML"
+  },
+  "17": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP017",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578944",
+    "raw_data": "NEG_AP017.mzXML POS_AP017.mzXML"
+  },
+  "18": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP018",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578897",
+    "raw_data": "NEG_AP018.mzXML POS_AP018.mzXML"
+  },
+  "19": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP019",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578906",
+    "raw_data": "NEG_AP019.mzXML POS_AP019.mzXML"
+  },
+  "20": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP020",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578905",
+    "raw_data": "NEG_AP020.mzXML POS_AP020.mzXML"
+  },
+  "21": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP021",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578904",
+    "raw_data": "NEG_AP021.mzXML POS_AP021.mzXML"
+  },
+  "22": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP022",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578903",
+    "raw_data": "NEG_AP022.mzXML POS_AP022.mzXML"
+  },
+  "23": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP023",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578902",
+    "raw_data": "NEG_AP023.mzXML POS_AP023.mzXML"
+  },
+  "24": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP024",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578901",
+    "raw_data": "NEG_AP024.mzXML POS_AP024.mzXML"
+  },
+  "25": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP025",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578900",
+    "raw_data": "NEG_AP025.mzXML POS_AP025.mzXML"
+  },
+  "26": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP026",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578899",
+    "raw_data": "NEG_AP026.mzXML POS_AP026.mzXML"
+  },
+  "27": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP027",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578898",
+    "raw_data": "NEG_AP027.mzXML POS_AP027.mzXML"
+  },
+  "28": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP028",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578919",
+    "raw_data": "NEG_AP028.mzXML POS_AP028.mzXML"
+  },
+  "29": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP029",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578908",
+    "raw_data": "NEG_AP029.mzXML POS_AP029.mzXML"
+  },
+  "30": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP030",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578920",
+    "raw_data": "NEG_AP030.mzXML POS_AP030.mzXML"
+  },
+  "31": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP031",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578933",
+    "raw_data": "NEG_AP031.mzXML POS_AP031.mzXML"
+  },
+  "32": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP032",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578943",
+    "raw_data": "NEG_AP032.mzXML POS_AP032.mzXML"
+  },
+  "33": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP033",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578942",
+    "raw_data": "NEG_AP033.mzXML POS_AP033.mzXML"
+  },
+  "34": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP034",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578941",
+    "raw_data": "NEG_AP034.mzXML POS_AP034.mzXML"
+  },
+  "35": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP035",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578940",
+    "raw_data": "NEG_AP035.mzXML POS_AP035.mzXML"
+  },
+  "36": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP036",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578939",
+    "raw_data": "NEG_AP036.mzXML POS_AP036.mzXML"
+  },
+  "37": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP037",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578938",
+    "raw_data": "NEG_AP037.mzXML POS_AP037.mzXML"
+  },
+  "38": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP038",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578937",
+    "raw_data": "NEG_AP038.mzXML POS_AP038.mzXML"
+  },
+  "39": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP039",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578936",
+    "raw_data": "NEG_AP039.mzXML POS_AP039.mzXML"
+  },
+  "40": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP040",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578935",
+    "raw_data": "NEG_AP040.mzXML POS_AP040.mzXML"
+  },
+  "41": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP041",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578934",
+    "raw_data": "NEG_AP041.mzXML POS_AP041.mzXML"
+  },
+  "42": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP042",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578932",
+    "raw_data": "NEG_AP042.mzXML POS_AP042.mzXML"
+  },
+  "43": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP043",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578922",
+    "raw_data": "NEG_AP043.mzXML POS_AP043.mzXML"
+  },
+  "44": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP044",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578931",
+    "raw_data": "NEG_AP044.mzXML POS_AP044.mzXML"
+  },
+  "45": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP045",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578930",
+    "raw_data": "NEG_AP045.mzXML POS_AP045.mzXML"
+  },
+  "46": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP046",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578929",
+    "raw_data": "NEG_AP046.mzXML POS_AP046.mzXML"
+  },
+  "47": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP047",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578928",
+    "raw_data": "NEG_AP047.mzXML POS_AP047.mzXML"
+  },
+  "48": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP048",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578927",
+    "raw_data": "NEG_AP048.mzXML POS_AP048.mzXML"
+  },
+  "49": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP049",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578926",
+    "raw_data": "NEG_AP049.mzXML POS_AP049.mzXML"
+  },
+  "50": {
+    "study_id": "ST004767",
+    "local_sample_id": "AP050",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:acute pancreatitis",
+    "mb_sample_id": "SA578925",
+    "raw_data": "NEG_AP050.mzXML POS_AP050.mzXML"
+  },
+  "51": {
+    "study_id": "ST004767",
+    "local_sample_id": "CP001",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Chronic Pancreatitis",
+    "mb_sample_id": "SA578807",
+    "raw_data": "NEG_CP001.mzXML POS_CP001.mzXML"
+  },
+  "52": {
+    "study_id": "ST004767",
+    "local_sample_id": "CP002",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Chronic Pancreatitis",
+    "mb_sample_id": "SA578808",
+    "raw_data": "NEG_CP002.mzXML POS_CP002.mzXML"
+  },
+  "53": {
+    "study_id": "ST004767",
+    "local_sample_id": "CP003",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Chronic Pancreatitis",
+    "mb_sample_id": "SA578809",
+    "raw_data": "NEG_CP003.mzXML POS_CP003.mzXML"
+  },
+  "54": {
+    "study_id": "ST004767",
+    "local_sample_id": "CP004",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Chronic Pancreatitis",
+    "mb_sample_id": "SA578810",
+    "raw_data": "NEG_CP004.mzXML POS_CP004.mzXML"
+  },
+  "55": {
+    "study_id": "ST004767",
+    "local_sample_id": "CP005",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Chronic Pancreatitis",
+    "mb_sample_id": "SA578811",
+    "raw_data": "NEG_CP005.mzXML POS_CP005.mzXML"
+  },
+  "56": {
+    "study_id": "ST004767",
+    "local_sample_id": "CP006",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Chronic Pancreatitis",
+    "mb_sample_id": "SA578812",
+    "raw_data": "NEG_CP006.mzXML POS_CP006.mzXML"
+  },
+  "57": {
+    "study_id": "ST004767",
+    "local_sample_id": "CP007",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Chronic Pancreatitis",
+    "mb_sample_id": "SA578813",
+    "raw_data": "NEG_CP007.mzXML POS_CP007.mzXML"
+  },
+  "58": {
+    "study_id": "ST004767",
+    "local_sample_id": "CP008",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Chronic Pancreatitis",
+    "mb_sample_id": "SA578806",
+    "raw_data": "NEG_CP008.mzXML POS_CP008.mzXML"
+  },
+  "59": {
+    "study_id": "ST004767",
+    "local_sample_id": "CP009",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Chronic Pancreatitis",
+    "mb_sample_id": "SA578814",
+    "raw_data": "NEG_CP009.mzXML POS_CP009.mzXML"
+  },
+  "60": {
+    "study_id": "ST004767",
+    "local_sample_id": "CP010",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Chronic Pancreatitis",
+    "mb_sample_id": "SA578824",
+    "raw_data": "NEG_CP010.mzXML POS_CP010.mzXML"
+  },
+  "61": {
+    "study_id": "ST004767",
+    "local_sample_id": "CP011",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Chronic Pancreatitis",
+    "mb_sample_id": "SA578816",
+    "raw_data": "NEG_CP011.mzXML POS_CP011.mzXML"
+  },
+  "62": {
+    "study_id": "ST004767",
+    "local_sample_id": "CP012",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Chronic Pancreatitis",
+    "mb_sample_id": "SA578817",
+    "raw_data": "NEG_CP012.mzXML POS_CP012.mzXML"
+  },
+  "63": {
+    "study_id": "ST004767",
+    "local_sample_id": "CP013",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Chronic Pancreatitis",
+    "mb_sample_id": "SA578818",
+    "raw_data": "NEG_CP013.mzXML POS_CP013.mzXML"
+  },
+  "64": {
+    "study_id": "ST004767",
+    "local_sample_id": "CP014",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Chronic Pancreatitis",
+    "mb_sample_id": "SA578819",
+    "raw_data": "NEG_CP014.mzXML POS_CP014.mzXML"
+  },
+  "65": {
+    "study_id": "ST004767",
+    "local_sample_id": "CP015",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Chronic Pancreatitis",
+    "mb_sample_id": "SA578820",
+    "raw_data": "NEG_CP015.mzXML POS_CP015.mzXML"
+  },
+  "66": {
+    "study_id": "ST004767",
+    "local_sample_id": "CP016",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Chronic Pancreatitis",
+    "mb_sample_id": "SA578821",
+    "raw_data": "NEG_CP016.mzXML POS_CP016.mzXML"
+  },
+  "67": {
+    "study_id": "ST004767",
+    "local_sample_id": "CP017",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Chronic Pancreatitis",
+    "mb_sample_id": "SA578804",
+    "raw_data": "NEG_CP017.mzXML POS_CP017.mzXML"
+  },
+  "68": {
+    "study_id": "ST004767",
+    "local_sample_id": "CP018",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Chronic Pancreatitis",
+    "mb_sample_id": "SA578822",
+    "raw_data": "NEG_CP018.mzXML POS_CP018.mzXML"
+  },
+  "69": {
+    "study_id": "ST004767",
+    "local_sample_id": "CP019",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Chronic Pancreatitis",
+    "mb_sample_id": "SA578823",
+    "raw_data": "NEG_CP019.mzXML POS_CP019.mzXML"
+  },
+  "70": {
+    "study_id": "ST004767",
+    "local_sample_id": "CP020",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Chronic Pancreatitis",
+    "mb_sample_id": "SA578815",
+    "raw_data": "NEG_CP020.mzXML POS_CP020.mzXML"
+  },
+  "71": {
+    "study_id": "ST004767",
+    "local_sample_id": "CP021",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Chronic Pancreatitis",
+    "mb_sample_id": "SA578805",
+    "raw_data": "NEG_CP021.mzXML POS_CP021.mzXML"
+  },
+  "72": {
+    "study_id": "ST004767",
+    "local_sample_id": "CP022",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Chronic Pancreatitis",
+    "mb_sample_id": "SA578798",
+    "raw_data": "NEG_CP022.mzXML POS_CP022.mzXML"
+  },
+  "73": {
+    "study_id": "ST004767",
+    "local_sample_id": "CP023",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Chronic Pancreatitis",
+    "mb_sample_id": "SA578803",
+    "raw_data": "NEG_CP023.mzXML POS_CP023.mzXML"
+  },
+  "74": {
+    "study_id": "ST004767",
+    "local_sample_id": "CP024",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Chronic Pancreatitis",
+    "mb_sample_id": "SA578786",
+    "raw_data": "NEG_CP024.mzXML POS_CP024.mzXML"
+  },
+  "75": {
+    "study_id": "ST004767",
+    "local_sample_id": "CP025",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Chronic Pancreatitis",
+    "mb_sample_id": "SA578787",
+    "raw_data": "NEG_CP025.mzXML POS_CP025.mzXML"
+  },
+  "76": {
+    "study_id": "ST004767",
+    "local_sample_id": "CP026",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Chronic Pancreatitis",
+    "mb_sample_id": "SA578788",
+    "raw_data": "NEG_CP026.mzXML POS_CP026.mzXML"
+  },
+  "77": {
+    "study_id": "ST004767",
+    "local_sample_id": "CP027",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Chronic Pancreatitis",
+    "mb_sample_id": "SA578789",
+    "raw_data": "NEG_CP027.mzXML POS_CP027.mzXML"
+  },
+  "78": {
+    "study_id": "ST004767",
+    "local_sample_id": "CP028",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Chronic Pancreatitis",
+    "mb_sample_id": "SA578790",
+    "raw_data": "NEG_CP028.mzXML POS_CP028.mzXML"
+  },
+  "79": {
+    "study_id": "ST004767",
+    "local_sample_id": "CP029",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Chronic Pancreatitis",
+    "mb_sample_id": "SA578791",
+    "raw_data": "NEG_CP029.mzXML POS_CP029.mzXML"
+  },
+  "80": {
+    "study_id": "ST004767",
+    "local_sample_id": "CP030",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Chronic Pancreatitis",
+    "mb_sample_id": "SA578792",
+    "raw_data": "NEG_CP030.mzXML POS_CP030.mzXML"
+  },
+  "81": {
+    "study_id": "ST004767",
+    "local_sample_id": "CP031",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Chronic Pancreatitis",
+    "mb_sample_id": "SA578794",
+    "raw_data": "NEG_CP031.mzXML POS_CP031.mzXML"
+  },
+  "82": {
+    "study_id": "ST004767",
+    "local_sample_id": "CP032",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Chronic Pancreatitis",
+    "mb_sample_id": "SA578795",
+    "raw_data": "NEG_CP032.mzXML POS_CP032.mzXML"
+  },
+  "83": {
+    "study_id": "ST004767",
+    "local_sample_id": "CP033",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Chronic Pancreatitis",
+    "mb_sample_id": "SA578796",
+    "raw_data": "NEG_CP033.mzXML POS_CP033.mzXML"
+  },
+  "84": {
+    "study_id": "ST004767",
+    "local_sample_id": "CP034",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Chronic Pancreatitis",
+    "mb_sample_id": "SA578797",
+    "raw_data": "NEG_CP034.mzXML POS_CP034.mzXML"
+  },
+  "85": {
+    "study_id": "ST004767",
+    "local_sample_id": "CP035",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Chronic Pancreatitis",
+    "mb_sample_id": "SA578793",
+    "raw_data": "NEG_CP035.mzXML POS_CP035.mzXML"
+  },
+  "86": {
+    "study_id": "ST004767",
+    "local_sample_id": "CP036",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Chronic Pancreatitis",
+    "mb_sample_id": "SA578799",
+    "raw_data": "NEG_CP036.mzXML POS_CP036.mzXML"
+  },
+  "87": {
+    "study_id": "ST004767",
+    "local_sample_id": "CP037",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Chronic Pancreatitis",
+    "mb_sample_id": "SA578800",
+    "raw_data": "NEG_CP037.mzXML POS_CP037.mzXML"
+  },
+  "88": {
+    "study_id": "ST004767",
+    "local_sample_id": "CP038",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Chronic Pancreatitis",
+    "mb_sample_id": "SA578801",
+    "raw_data": "NEG_CP038.mzXML POS_CP038.mzXML"
+  },
+  "89": {
+    "study_id": "ST004767",
+    "local_sample_id": "CP039",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Chronic Pancreatitis",
+    "mb_sample_id": "SA578802",
+    "raw_data": "NEG_CP039.mzXML POS_CP039.mzXML"
+  },
+  "90": {
+    "study_id": "ST004767",
+    "local_sample_id": "C001",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578773",
+    "raw_data": "NEG_C001.mzXML POS_C001.mzXML"
+  },
+  "91": {
+    "study_id": "ST004767",
+    "local_sample_id": "C002",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578757",
+    "raw_data": "NEG_C002.mzXML POS_C002.mzXML"
+  },
+  "92": {
+    "study_id": "ST004767",
+    "local_sample_id": "C003",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578756",
+    "raw_data": "NEG_C003.mzXML POS_C003.mzXML"
+  },
+  "93": {
+    "study_id": "ST004767",
+    "local_sample_id": "C004",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578755",
+    "raw_data": "NEG_C004.mzXML POS_C004.mzXML"
+  },
+  "94": {
+    "study_id": "ST004767",
+    "local_sample_id": "C005",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578754",
+    "raw_data": "NEG_C005.mzXML POS_C005.mzXML"
+  },
+  "95": {
+    "study_id": "ST004767",
+    "local_sample_id": "C006",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578753",
+    "raw_data": "NEG_C006.mzXML POS_C006.mzXML"
+  },
+  "96": {
+    "study_id": "ST004767",
+    "local_sample_id": "C007",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578759",
+    "raw_data": "NEG_C007.mzXML POS_C007.mzXML"
+  },
+  "97": {
+    "study_id": "ST004767",
+    "local_sample_id": "C008",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578752",
+    "raw_data": "NEG_C008.mzXML POS_C008.mzXML"
+  },
+  "98": {
+    "study_id": "ST004767",
+    "local_sample_id": "C009",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578751",
+    "raw_data": "NEG_C009.mzXML POS_C009.mzXML"
+  },
+  "99": {
+    "study_id": "ST004767",
+    "local_sample_id": "C010",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578750",
+    "raw_data": "NEG_C010.mzXML POS_C010.mzXML"
+  },
+  "100": {
+    "study_id": "ST004767",
+    "local_sample_id": "C011",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578749",
+    "raw_data": "NEG_C011.mzXML POS_C011.mzXML"
+  },
+  "101": {
+    "study_id": "ST004767",
+    "local_sample_id": "C012",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578748",
+    "raw_data": "NEG_C012.mzXML POS_C012.mzXML"
+  },
+  "102": {
+    "study_id": "ST004767",
+    "local_sample_id": "C013",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578746",
+    "raw_data": "NEG_C013.mzXML POS_C013.mzXML"
+  },
+  "103": {
+    "study_id": "ST004767",
+    "local_sample_id": "C014",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578735",
+    "raw_data": "NEG_C014.mzXML POS_C014.mzXML"
+  },
+  "104": {
+    "study_id": "ST004767",
+    "local_sample_id": "C015",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578745",
+    "raw_data": "NEG_C015.mzXML POS_C015.mzXML"
+  },
+  "105": {
+    "study_id": "ST004767",
+    "local_sample_id": "C016",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578744",
+    "raw_data": "NEG_C016.mzXML POS_C016.mzXML"
+  },
+  "106": {
+    "study_id": "ST004767",
+    "local_sample_id": "C017",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578743",
+    "raw_data": "NEG_C017.mzXML POS_C017.mzXML"
+  },
+  "107": {
+    "study_id": "ST004767",
+    "local_sample_id": "C018",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578742",
+    "raw_data": "NEG_C018.mzXML POS_C018.mzXML"
+  },
+  "108": {
+    "study_id": "ST004767",
+    "local_sample_id": "C019",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578741",
+    "raw_data": "NEG_C019.mzXML POS_C019.mzXML"
+  },
+  "109": {
+    "study_id": "ST004767",
+    "local_sample_id": "C020",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578740",
+    "raw_data": "NEG_C020.mzXML POS_C020.mzXML"
+  },
+  "110": {
+    "study_id": "ST004767",
+    "local_sample_id": "C021",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578739",
+    "raw_data": "NEG_C021.mzXML POS_C021.mzXML"
+  },
+  "111": {
+    "study_id": "ST004767",
+    "local_sample_id": "C022",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578738",
+    "raw_data": "NEG_C022.mzXML POS_C022.mzXML"
+  },
+  "112": {
+    "study_id": "ST004767",
+    "local_sample_id": "C023",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578737",
+    "raw_data": "NEG_C023.mzXML POS_C023.mzXML"
+  },
+  "113": {
+    "study_id": "ST004767",
+    "local_sample_id": "C024",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578736",
+    "raw_data": "NEG_C024.mzXML POS_C024.mzXML"
+  },
+  "114": {
+    "study_id": "ST004767",
+    "local_sample_id": "C025",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578758",
+    "raw_data": "NEG_C025.mzXML POS_C025.mzXML"
+  },
+  "115": {
+    "study_id": "ST004767",
+    "local_sample_id": "C026",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578747",
+    "raw_data": "NEG_C026.mzXML POS_C026.mzXML"
+  },
+  "116": {
+    "study_id": "ST004767",
+    "local_sample_id": "C027",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578760",
+    "raw_data": "NEG_C027.mzXML POS_C027.mzXML"
+  },
+  "117": {
+    "study_id": "ST004767",
+    "local_sample_id": "C028",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578764",
+    "raw_data": "NEG_C028.mzXML POS_C028.mzXML"
+  },
+  "118": {
+    "study_id": "ST004767",
+    "local_sample_id": "C029",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578781",
+    "raw_data": "NEG_C029.mzXML POS_C029.mzXML"
+  },
+  "119": {
+    "study_id": "ST004767",
+    "local_sample_id": "C030",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578777",
+    "raw_data": "NEG_C030.mzXML POS_C030.mzXML"
+  },
+  "120": {
+    "study_id": "ST004767",
+    "local_sample_id": "C031",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578778",
+    "raw_data": "NEG_C031.mzXML POS_C031.mzXML"
+  },
+  "121": {
+    "study_id": "ST004767",
+    "local_sample_id": "C032",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578780",
+    "raw_data": "NEG_C032.mzXML POS_C032.mzXML"
+  },
+  "122": {
+    "study_id": "ST004767",
+    "local_sample_id": "C033",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578779",
+    "raw_data": "NEG_C033.mzXML POS_C033.mzXML"
+  },
+  "123": {
+    "study_id": "ST004767",
+    "local_sample_id": "C034",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578775",
+    "raw_data": "NEG_C034.mzXML POS_C034.mzXML"
+  },
+  "124": {
+    "study_id": "ST004767",
+    "local_sample_id": "C035",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578782",
+    "raw_data": "NEG_C035.mzXML POS_C035.mzXML"
+  },
+  "125": {
+    "study_id": "ST004767",
+    "local_sample_id": "C036",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578783",
+    "raw_data": "NEG_C036.mzXML POS_C036.mzXML"
+  },
+  "126": {
+    "study_id": "ST004767",
+    "local_sample_id": "C037",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578784",
+    "raw_data": "NEG_C037.mzXML POS_C037.mzXML"
+  },
+  "127": {
+    "study_id": "ST004767",
+    "local_sample_id": "C038",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578785",
+    "raw_data": "NEG_C038.mzXML POS_C038.mzXML"
+  },
+  "128": {
+    "study_id": "ST004767",
+    "local_sample_id": "C039",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578776",
+    "raw_data": "NEG_C039.mzXML POS_C039.mzXML"
+  },
+  "129": {
+    "study_id": "ST004767",
+    "local_sample_id": "C040",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578774",
+    "raw_data": "NEG_C040.mzXML POS_C040.mzXML"
+  },
+  "130": {
+    "study_id": "ST004767",
+    "local_sample_id": "C041",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578761",
+    "raw_data": "NEG_C041.mzXML POS_C041.mzXML"
+  },
+  "131": {
+    "study_id": "ST004767",
+    "local_sample_id": "C042",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578772",
+    "raw_data": "NEG_C042.mzXML POS_C042.mzXML"
+  },
+  "132": {
+    "study_id": "ST004767",
+    "local_sample_id": "C043",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578771",
+    "raw_data": "NEG_C043.mzXML POS_C043.mzXML"
+  },
+  "133": {
+    "study_id": "ST004767",
+    "local_sample_id": "C044",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578770",
+    "raw_data": "NEG_C044.mzXML POS_C044.mzXML"
+  },
+  "134": {
+    "study_id": "ST004767",
+    "local_sample_id": "C045",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578769",
+    "raw_data": "NEG_C045.mzXML POS_C045.mzXML"
+  },
+  "135": {
+    "study_id": "ST004767",
+    "local_sample_id": "C046",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578768",
+    "raw_data": "NEG_C046.mzXML POS_C046.mzXML"
+  },
+  "136": {
+    "study_id": "ST004767",
+    "local_sample_id": "C047",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578767",
+    "raw_data": "NEG_C047.mzXML POS_C047.mzXML"
+  },
+  "137": {
+    "study_id": "ST004767",
+    "local_sample_id": "C048",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578766",
+    "raw_data": "NEG_C048.mzXML POS_C048.mzXML"
+  },
+  "138": {
+    "study_id": "ST004767",
+    "local_sample_id": "C049",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578765",
+    "raw_data": "NEG_C049.mzXML POS_C049.mzXML"
+  },
+  "139": {
+    "study_id": "ST004767",
+    "local_sample_id": "C050",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578763",
+    "raw_data": "NEG_C050.mzXML POS_C050.mzXML"
+  },
+  "140": {
+    "study_id": "ST004767",
+    "local_sample_id": "C051",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:CONTROL",
+    "mb_sample_id": "SA578762",
+    "raw_data": "NEG_C051.mzXML POS_C051.mzXML"
+  },
+  "141": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA001",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578826",
+    "raw_data": "NEG_PA001.mzXML POS_PA001.mzXML"
+  },
+  "142": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA002",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578825",
+    "raw_data": "NEG_PA002.mzXML POS_PA002.mzXML"
+  },
+  "143": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA003",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578864",
+    "raw_data": "NEG_PA003.mzXML POS_PA003.mzXML"
+  },
+  "144": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA004",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578865",
+    "raw_data": "NEG_PA004.mzXML POS_PA004.mzXML"
+  },
+  "145": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA005",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578866",
+    "raw_data": "NEG_PA005.mzXML POS_PA005.mzXML"
+  },
+  "146": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA006",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578867",
+    "raw_data": "NEG_PA006.mzXML POS_PA006.mzXML"
+  },
+  "147": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA007",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578862",
+    "raw_data": "NEG_PA007.mzXML POS_PA007.mzXML"
+  },
+  "148": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA008",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578869",
+    "raw_data": "NEG_PA008.mzXML POS_PA008.mzXML"
+  },
+  "149": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA009",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578874",
+    "raw_data": "NEG_PA009.mzXML POS_PA009.mzXML"
+  },
+  "150": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA010",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578870",
+    "raw_data": "NEG_PA010.mzXML POS_PA010.mzXML"
+  },
+  "151": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA011",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578871",
+    "raw_data": "NEG_PA011.mzXML POS_PA011.mzXML"
+  },
+  "152": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA012",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578872",
+    "raw_data": "NEG_PA012.mzXML POS_PA012.mzXML"
+  },
+  "153": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA013",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578873",
+    "raw_data": "NEG_PA013.mzXML POS_PA013.mzXML"
+  },
+  "154": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA014",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578863",
+    "raw_data": "NEG_PA014.mzXML POS_PA014.mzXML"
+  },
+  "155": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA015",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578860",
+    "raw_data": "NEG_PA015.mzXML POS_PA015.mzXML"
+  },
+  "156": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA016",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578844",
+    "raw_data": "NEG_PA016.mzXML POS_PA016.mzXML"
+  },
+  "157": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA017",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578859",
+    "raw_data": "NEG_PA017.mzXML POS_PA017.mzXML"
+  },
+  "158": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA018",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578829",
+    "raw_data": "NEG_PA018.mzXML POS_PA018.mzXML"
+  },
+  "159": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA019",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578830",
+    "raw_data": "NEG_PA019.mzXML POS_PA019.mzXML"
+  },
+  "160": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA020",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578831",
+    "raw_data": "NEG_PA020.mzXML POS_PA020.mzXML"
+  },
+  "161": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA021",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578832",
+    "raw_data": "NEG_PA021.mzXML POS_PA021.mzXML"
+  },
+  "162": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA022",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578833",
+    "raw_data": "NEG_PA022.mzXML POS_PA022.mzXML"
+  },
+  "163": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA023",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578834",
+    "raw_data": "NEG_PA023.mzXML POS_PA023.mzXML"
+  },
+  "164": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA024",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578835",
+    "raw_data": "NEG_PA024.mzXML POS_PA024.mzXML"
+  },
+  "165": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA025",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578836",
+    "raw_data": "NEG_PA025.mzXML POS_PA025.mzXML"
+  },
+  "166": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA026",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578837",
+    "raw_data": "NEG_PA026.mzXML POS_PA026.mzXML"
+  },
+  "167": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA027",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578838",
+    "raw_data": "NEG_PA027.mzXML POS_PA027.mzXML"
+  },
+  "168": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA028",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578839",
+    "raw_data": "NEG_PA028.mzXML POS_PA028.mzXML"
+  },
+  "169": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA029",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578840",
+    "raw_data": "NEG_PA029.mzXML POS_PA029.mzXML"
+  },
+  "170": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA030",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578851",
+    "raw_data": "NEG_PA030.mzXML POS_PA030.mzXML"
+  },
+  "171": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA031",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578861",
+    "raw_data": "NEG_PA031.mzXML POS_PA031.mzXML"
+  },
+  "172": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA032",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578868",
+    "raw_data": "NEG_PA032.mzXML POS_PA032.mzXML"
+  },
+  "173": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA033",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578858",
+    "raw_data": "NEG_PA033.mzXML POS_PA033.mzXML"
+  },
+  "174": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA034",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578857",
+    "raw_data": "NEG_PA034.mzXML POS_PA034.mzXML"
+  },
+  "175": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA035",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578856",
+    "raw_data": "NEG_PA035.mzXML POS_PA035.mzXML"
+  },
+  "176": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA036",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578855",
+    "raw_data": "NEG_PA036.mzXML POS_PA036.mzXML"
+  },
+  "177": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA037",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578854",
+    "raw_data": "NEG_PA037.mzXML POS_PA037.mzXML"
+  },
+  "178": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA038",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578853",
+    "raw_data": "NEG_PA038.mzXML POS_PA038.mzXML"
+  },
+  "179": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA039",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578852",
+    "raw_data": "NEG_PA039.mzXML POS_PA039.mzXML"
+  },
+  "180": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA040",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578827",
+    "raw_data": "NEG_PA040.mzXML POS_PA040.mzXML"
+  },
+  "181": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA041",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578850",
+    "raw_data": "NEG_PA041.mzXML POS_PA041.mzXML"
+  },
+  "182": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA042",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578849",
+    "raw_data": "NEG_PA042.mzXML POS_PA042.mzXML"
+  },
+  "183": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA043",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578848",
+    "raw_data": "NEG_PA043.mzXML POS_PA043.mzXML"
+  },
+  "184": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA044",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578847",
+    "raw_data": "NEG_PA044.mzXML POS_PA044.mzXML"
+  },
+  "185": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA045",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578846",
+    "raw_data": "NEG_PA045.mzXML POS_PA045.mzXML"
+  },
+  "186": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA046",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578845",
+    "raw_data": "NEG_PA046.mzXML POS_PA046.mzXML"
+  },
+  "187": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA047",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578843",
+    "raw_data": "NEG_PA047.mzXML POS_PA047.mzXML"
+  },
+  "188": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA048",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578828",
+    "raw_data": "NEG_PA048.mzXML POS_PA048.mzXML"
+  },
+  "189": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA049",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578842",
+    "raw_data": "NEG_PA049.mzXML POS_PA049.mzXML"
+  },
+  "190": {
+    "study_id": "ST004767",
+    "local_sample_id": "PA050",
+    "sample_source": "Blood plasma",
+    "factors": "Sample source:Blood plasma | Disease Status:Pancreatic adenocarcinoma",
+    "mb_sample_id": "SA578841",
+    "raw_data": "NEG_PA050.mzXML POS_PA050.mzXML"
+  },
+  "191": {
+    "study_id": "ST004767",
+    "local_sample_id": "QC01",
+    "sample_source": "_QC_",
+    "factors": "Sample source:Blood plasma | Disease Status:QC",
+    "mb_sample_id": "SA578893",
+    "raw_data": "NEG_QC01.mzXML POS_QC01.mzXML"
+  },
+  "192": {
+    "study_id": "ST004767",
+    "local_sample_id": "QC02",
+    "sample_source": "_QC_",
+    "factors": "Sample source:Blood plasma | Disease Status:QC",
+    "mb_sample_id": "SA578892",
+    "raw_data": "NEG_QC02.mzXML POS_QC02.mzXML"
+  },
+  "193": {
+    "study_id": "ST004767",
+    "local_sample_id": "QC03",
+    "sample_source": "_QC_",
+    "factors": "Sample source:Blood plasma | Disease Status:QC",
+    "mb_sample_id": "SA578891",
+    "raw_data": "NEG_QC03.mzXML POS_QC03.mzXML"
+  },
+  "194": {
+    "study_id": "ST004767",
+    "local_sample_id": "QC04",
+    "sample_source": "_QC_",
+    "factors": "Sample source:Blood plasma | Disease Status:QC",
+    "mb_sample_id": "SA578890",
+    "raw_data": "NEG_QC04.mzXML POS_QC04.mzXML"
+  },
+  "195": {
+    "study_id": "ST004767",
+    "local_sample_id": "QC05",
+    "sample_source": "_QC_",
+    "factors": "Sample source:Blood plasma | Disease Status:QC",
+    "mb_sample_id": "SA578894",
+    "raw_data": "NEG_QC05.mzXML POS_QC05.mzXML"
+  },
+  "196": {
+    "study_id": "ST004767",
+    "local_sample_id": "QC06",
+    "sample_source": "_QC_",
+    "factors": "Sample source:Blood plasma | Disease Status:QC",
+    "mb_sample_id": "SA578889",
+    "raw_data": "NEG_QC06.mzXML POS_QC06.mzXML"
+  },
+  "197": {
+    "study_id": "ST004767",
+    "local_sample_id": "QC07",
+    "sample_source": "_QC_",
+    "factors": "Sample source:Blood plasma | Disease Status:QC",
+    "mb_sample_id": "SA578888",
+    "raw_data": "NEG_QC07.mzXML POS_QC07.mzXML"
+  },
+  "198": {
+    "study_id": "ST004767",
+    "local_sample_id": "QC08",
+    "sample_source": "_QC_",
+    "factors": "Sample source:Blood plasma | Disease Status:QC",
+    "mb_sample_id": "SA578887",
+    "raw_data": "NEG_QC08.mzXML POS_QC08.mzXML"
+  },
+  "199": {
+    "study_id": "ST004767",
+    "local_sample_id": "QC09",
+    "sample_source": "_QC_",
+    "factors": "Sample source:Blood plasma | Disease Status:QC",
+    "mb_sample_id": "SA578884",
+    "raw_data": "NEG_QC09.mzXML POS_QC09.mzXML"
+  },
+  "200": {
+    "study_id": "ST004767",
+    "local_sample_id": "QC10",
+    "sample_source": "_QC_",
+    "factors": "Sample source:Blood plasma | Disease Status:QC",
+    "mb_sample_id": "SA578886",
+    "raw_data": "NEG_QC10.mzXML POS_QC10.mzXML"
+  },
+  "201": {
+    "study_id": "ST004767",
+    "local_sample_id": "QC11",
+    "sample_source": "_QC_",
+    "factors": "Sample source:Blood plasma | Disease Status:QC",
+    "mb_sample_id": "SA578885",
+    "raw_data": "NEG_QC11.mzXML POS_QC11.mzXML"
+  },
+  "202": {
+    "study_id": "ST004767",
+    "local_sample_id": "QC12",
+    "sample_source": "_QC_",
+    "factors": "Sample source:Blood plasma | Disease Status:QC",
+    "mb_sample_id": "SA578875",
+    "raw_data": "NEG_QC12.mzXML POS_QC12.mzXML"
+  },
+  "203": {
+    "study_id": "ST004767",
+    "local_sample_id": "QC13",
+    "sample_source": "_QC_",
+    "factors": "Sample source:Blood plasma | Disease Status:QC",
+    "mb_sample_id": "SA578883",
+    "raw_data": "NEG_QC13.mzXML POS_QC13.mzXML"
+  },
+  "204": {
+    "study_id": "ST004767",
+    "local_sample_id": "QC14",
+    "sample_source": "_QC_",
+    "factors": "Sample source:Blood plasma | Disease Status:QC",
+    "mb_sample_id": "SA578882",
+    "raw_data": "NEG_QC14.mzXML POS_QC14.mzXML"
+  },
+  "205": {
+    "study_id": "ST004767",
+    "local_sample_id": "QC15",
+    "sample_source": "_QC_",
+    "factors": "Sample source:Blood plasma | Disease Status:QC",
+    "mb_sample_id": "SA578881",
+    "raw_data": "NEG_QC15.mzXML POS_QC15.mzXML"
+  },
+  "206": {
+    "study_id": "ST004767",
+    "local_sample_id": "QC16",
+    "sample_source": "_QC_",
+    "factors": "Sample source:Blood plasma | Disease Status:QC",
+    "mb_sample_id": "SA578880",
+    "raw_data": "NEG_QC16.mzXML POS_QC16.mzXML"
+  },
+  "207": {
+    "study_id": "ST004767",
+    "local_sample_id": "QC17",
+    "sample_source": "_QC_",
+    "factors": "Sample source:Blood plasma | Disease Status:QC",
+    "mb_sample_id": "SA578879",
+    "raw_data": "NEG_QC17.mzXML POS_QC17.mzXML"
+  },
+  "208": {
+    "study_id": "ST004767",
+    "local_sample_id": "QC18",
+    "sample_source": "_QC_",
+    "factors": "Sample source:Blood plasma | Disease Status:QC",
+    "mb_sample_id": "SA578878",
+    "raw_data": "NEG_QC18.mzXML POS_QC18.mzXML"
+  },
+  "209": {
+    "study_id": "ST004767",
+    "local_sample_id": "QC19",
+    "sample_source": "_QC_",
+    "factors": "Sample source:Blood plasma | Disease Status:QC",
+    "mb_sample_id": "SA578877",
+    "raw_data": "NEG_QC19.mzXML POS_QC19.mzXML"
+  },
+  "210": {
+    "study_id": "ST004767",
+    "local_sample_id": "QC20",
+    "sample_source": "_QC_",
+    "factors": "Sample source:Blood plasma | Disease Status:QC",
+    "mb_sample_id": "SA578876",
+    "raw_data": "NEG_QC20.mzXML POS_QC20.mzXML"
+  }
+}

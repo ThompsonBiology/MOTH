@@ -1,0 +1,71 @@
+[build-system]
+requires = ["setuptools>=77.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "moth-omics"
+version = "1.0.0"
+description = "MOTH: Multi-Omics Testing of Hypotheses - No-code, glass-box cross-modal platform for transcriptomics and metabolomics"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    {name = "Derek L. Thompson"},
+    {name = "Emilio A. Ocampo"},
+    {name = "William C. Ray"},
+]
+keywords = [
+    "multi-omics",
+    "single-cell",
+    "maldi-msi",
+    "spatial-metabolomics",
+    "hypothesis-testing",
+    "reproducibility",
+]
+dependencies = [
+    # Generated from requirements.txt, which is
+    # the single source of truth. The two lists previously duplicated each
+    # other with different bounds and could drift apart silently.
+    "numpy>=1.24,<3",
+    "pandas>=2.0,<4",
+    "scipy>=1.11,<2",
+    "scikit-learn>=1.3,<2",
+    "scikit-image>=0.21,<1",
+    "scanpy>=1.10,<2",
+    "anndata>=0.10,<1",
+    "pyimzml>=1.5,<2",
+    "matplotlib>=3.7,<4",
+    "seaborn>=0.13,<1",
+    "plotly>=5.18,<8",
+    "gseapy>=1.1,<2",
+    "openpyxl>=3.1,<4",
+    "pyyaml>=6.0,<7",
+    "requests>=2.31,<3",
+    "truststore>=0.9,<1",
+    "igraph>=0.11,<2",
+    "Pillow>=10.0,<14",
+    "streamlit>=1.35,<2",
+    "pytest>=7.4,<10",
+    # Used by tests/test_codegen.py to check every branch of the generated
+    # script for undefined names. Test-only, but declared beside pytest so
+    # that an ordinary install can run the whole suite.
+    "pyflakes>=3.0,<5",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4",
+]
+
+[project.scripts]
+moth-ui = "moth_omics.cli:launch_ui"
+moth-run = "moth_omics.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["moth_omics*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

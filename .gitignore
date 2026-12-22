@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+data/
+cache/
+exports/
+results/
+*.npz
+*.h5ad
+*.imzML
+*.ibd
+tests/.tmp_test/
+.DS_Store
+scripts/archive/
+VERIFICATION_REPORT.md

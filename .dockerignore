@@ -1,0 +1,18 @@
+# Build context exclusions. Without this the whole working directory is sent to
+# the daemon, including downloaded datasets and caches, which makes builds slow
+# and images large.
+.git
+.gitignore
+.pytest_cache
+__pycache__
+*.pyc
+*.egg-info
+data/
+cache/
+results/
+exports/
+*.imzML
+*.ibd
+*.h5ad
+*.zip
+*.patch
